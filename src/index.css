@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+#page-in{
+  position:relative;
+perspective:1500px;
+}
+
+#page2{
+  position:relative;
+perspective:1500px;
+}
+
+#tiltDiv{
+  width:fit-content;
+}
+
